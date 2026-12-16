@@ -1,0 +1,8 @@
+# Excluir carpetas que no se conservarán
+/bin/
+/eclipse/
+/jars/
+/lib/
+/reobf/
+/set/
+/temp/
