@@ -194,3 +194,5 @@ CalledProcessError: Command '"C:\Program Files\Eclipse Adoptium\jdk-8.0.504.1-ho
 04:49:23 - !! Can not find server sources, try decompiling !!
 05:04:11 - "scalac" is not found on the PATH.  Scala files will not be recompiled
 05:04:56 - !! Can not find server sources, try decompiling !!
+07:22:49 - "scalac" is not found on the PATH.  Scala files will not be recompiled
+07:23:14 - !! Can not find server sources, try decompiling !!
