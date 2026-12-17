@@ -1,8 +1,14 @@
 # Excluir carpetas que no se conservarán
-/bin/
+/bin
+/docs/
 /eclipse/
 /jars/
 /lib/
 /reobf/
 /set/
+/runtime/
 /temp/
+/logs/
+/ktqsis-client.jar
+/jar.estado
+/javac.args
